@@ -1,0 +1,29 @@
+[
+  {
+    "sku": "demo.notes",
+    "gl": "DE",
+    "rating": 4.1,
+    "installs_min": 1000000,
+    "source": "play.google.com",
+    "price_source": "listing",
+    "title": "Example"
+  },
+  {
+    "sku": "demo.scan",
+    "gl": "DE",
+    "rating": 4.5,
+    "installs_min": 500000,
+    "source": "play.google.com",
+    "price_source": "listing",
+    "title": "Example"
+  },
+  {
+    "sku": "demo.timer",
+    "gl": "DE",
+    "rating": 4,
+    "installs_min": 10000,
+    "source": "play.google.com",
+    "price_source": "listing",
+    "title": "Example"
+  }
+]

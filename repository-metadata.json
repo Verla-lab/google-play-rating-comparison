@@ -1,0 +1,18 @@
+{
+  "owner": "Verla-lab",
+  "slug": "google-play-rating-comparison",
+  "title": "How to Compare Google Play App Ratings by Country with Python",
+  "description": "Compare authorized Google Play listing exports by package ID across two countries with Python. Export rating gaps and missing data to CSV and JSON.",
+  "topics": [
+    "google-play",
+    "python",
+    "app-store-optimization",
+    "android",
+    "market-research",
+    "csv",
+    "json"
+  ],
+  "status": "experimental",
+  "live_tested": false,
+  "engineering_approved": false
+}

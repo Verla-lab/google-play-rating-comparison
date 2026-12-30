@@ -1,0 +1,51 @@
+{
+  "status": "complete",
+  "markets": [
+    "US",
+    "DE"
+  ],
+  "records": [
+    {
+      "sku": "demo.notes",
+      "gl": "US",
+      "rating": 4.7,
+      "installs_min": 1000000
+    },
+    {
+      "sku": "demo.notes",
+      "gl": "DE",
+      "rating": 4.1,
+      "installs_min": 1000000
+    },
+    {
+      "sku": "demo.scan",
+      "gl": "US",
+      "rating": 4.2,
+      "installs_min": 500000
+    },
+    {
+      "sku": "demo.scan",
+      "gl": "DE",
+      "rating": 4.5,
+      "installs_min": 500000
+    },
+    {
+      "sku": "demo.studio",
+      "gl": "US",
+      "rating": 4.6,
+      "installs_min": 10000
+    },
+    {
+      "sku": "demo.timer",
+      "gl": "US",
+      "rating": null,
+      "installs_min": null
+    },
+    {
+      "sku": "demo.timer",
+      "gl": "DE",
+      "rating": 4,
+      "installs_min": 10000
+    }
+  ]
+}

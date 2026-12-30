@@ -1,0 +1,38 @@
+[
+  {
+    "sku": "demo.notes",
+    "gl": "US",
+    "rating": 4.7,
+    "installs_min": 1000000,
+    "source": "play.google.com",
+    "price_source": "listing",
+    "title": "Example"
+  },
+  {
+    "sku": "demo.scan",
+    "gl": "US",
+    "rating": 4.2,
+    "installs_min": 500000,
+    "source": "play.google.com",
+    "price_source": "listing",
+    "title": "Example"
+  },
+  {
+    "sku": "demo.studio",
+    "gl": "US",
+    "rating": 4.6,
+    "installs_min": 10000,
+    "source": "play.google.com",
+    "price_source": "listing",
+    "title": "Example"
+  },
+  {
+    "sku": "demo.timer",
+    "gl": "US",
+    "rating": null,
+    "installs_min": null,
+    "source": "play.google.com",
+    "price_source": "listing",
+    "title": "Example"
+  }
+]

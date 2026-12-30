@@ -1,0 +1,38 @@
+[
+  {
+    "package": "demo.notes",
+    "US_stars": 4.7,
+    "DE_stars": 4.1,
+    "delta": "-0.60",
+    "US_min": 1000000,
+    "DE_min": 1000000,
+    "state": "paired"
+  },
+  {
+    "package": "demo.scan",
+    "US_stars": 4.2,
+    "DE_stars": 4.5,
+    "delta": "0.30",
+    "US_min": 500000,
+    "DE_min": 500000,
+    "state": "paired"
+  },
+  {
+    "package": "demo.studio",
+    "US_stars": 4.6,
+    "DE_stars": null,
+    "delta": null,
+    "US_min": 10000,
+    "DE_min": null,
+    "state": "missing_DE"
+  },
+  {
+    "package": "demo.timer",
+    "US_stars": null,
+    "DE_stars": 4,
+    "delta": null,
+    "US_min": null,
+    "DE_min": 10000,
+    "state": "unrated"
+  }
+]
